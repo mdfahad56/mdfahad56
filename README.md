@@ -1,259 +1,41 @@
-# 👋 Hi, I'm Md Fahad
+# Hi, I’m Md Fahad
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;React.js+%7C+FastAPI+Developer;DSA+Problem+Solver;Learning+Generative+AI;Exploring+LLMs+%7C+RAG+%7C+AI+Agents" alt="Typing SVG" />
-</p>
+I build Python APIs and React apps. My current focus is helping people query databases in plain English and find the right study material across university archives.
 
-<p align="center">
-  <b>B.Tech CSE Student | Software Developer | DSA | GenAI Enthusiast</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mdfahad56">
-    <img src="https://komarev.com/ghpvc/?username=mdfahad56&label=Profile%20Views&color=58A6FF&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/mdfahad56?tab=followers">
-    <img src="https://img.shields.io/github/followers/mdfahad56?label=Followers&style=flat&color=58A6FF" alt="GitHub Followers"/>
-  </a>
-</p>
+**B.Tech CSE, 2027** · ABES Engineering College  
+Selected for the **Digital Specialist Engineer** role at Infosys.
 
----
+[LinkedIn](https://www.linkedin.com/in/mohammad-fahad-developer/) · [LeetCode](https://leetcode.com/u/MD_FAHAD1/) · [CodeChef](https://www.codechef.com/users/md_fahad406) · [HackerRank](https://www.hackerrank.com/profile/md_23b0121215)
 
-# 👨‍💻 About Me
+## Selected projects
 
-I'm a **B.Tech Computer Science student** passionate about software
-development, problem solving, backend development, and Generative AI.
+### [Text-to-SQL Generator](https://github.com/mdfahad56/TextToSql)
 
-- 💻 Interested in Full Stack & Backend Development
-- ⚛️ Building web applications with React.js
-- 🐍 Developing APIs using Python & FastAPI
-- 🧠 Practicing Data Structures & Algorithms
-- 🗄️ Working with SQL, MySQL & SQLite
-- 🤖 Currently learning Generative AI & LLMs
-- 🔗 Exploring LangChain, RAG & AI Agents
-- 🚀 Building practical and AI-powered applications
-- 💼 Open to internships, software development opportunities and collaborations
+Ask a question like “Which products had the most orders?” The app uses the database schema to generate SQL, checks that the query is a SELECT statement, and displays the results in React.
 
----
+`Python` `FastAPI` `SQLite` `Gemini` `React`
 
-## 🛠️ Tech Stack
+### [University Knowledge Assistant](https://github.com/mdfahad56/AI-Powered-University-Knowledge-Assistant)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,fastapi,mysql,sqlite,git,github,vscode" />
-</p>
+Students can find past exam papers by course, subject, semester and year. I’m exploring retrieval-augmented generation (RAG) so the assistant can answer questions using those documents.
 
----
+`FastAPI` `React` `Tailwind CSS`
 
-## 🛠️ Development Environment
+### Blood donation platform · [Frontend](https://github.com/mdfahad56/DU-frontend) / [Backend](https://github.com/mdfahad56/DU-backend)
 
-### 💻 Languages
+Built with my team at DU Hacks 5.0 to connect donors, patients, hospitals and blood banks. We used Socket.IO for real-time updates on blood requests.
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+`MongoDB` `Express` `React` `Node.js` `Socket.IO`
 
-### 🌐 Frontend
+## Problem solving
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
+I practice data structures and algorithms in C++. I’ve solved **270+ problems on [LeetCode](https://leetcode.com/u/MD_FAHAD1/)** and reached **2★ on [CodeChef](https://www.codechef.com/users/md_fahad406)**.
 
-### ⚙️ Backend
+## Certifications
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge"/>
-</p>
+Cisco Python Essentials 1 & 2 · IBM SQL 101 · HackerRank JavaScript (Basic) and CSS (Basic)
 
-### 🗄️ Database
+## GitHub activity
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-### 🔧 Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-# 🔭 Currently Exploring
-
-<p align="center">
-
-<a href="https://www.postgresql.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL"/>
-</a>
-
-</p>
-
-- 🤖 Generative AI
-- 🧠 Large Language Models
-- 🔗 LangChain
-- 📚 Retrieval-Augmented Generation (RAG)
-- ⚡ AI Agents
-- 🐘 MySQL
-- 🔌 AI APIs
-- 🚀 Scalable Backend Development
-
----
-
-# 🚀 Featured Projects
-
-## 🤖 Text-to-SQL Generator
-
-An AI-powered application that converts **natural language questions
-into SQL queries** and executes them against a database.
-
-### ✨ Features
-
-- 🗣️ Natural Language → SQL
-- 🤖 LLM-powered SQL generation
-- 🔐 JWT Authentication
-- 🛡️ SQL Query Validation
-- 🗄️ SQLite Database Integration
-- ⚡ FastAPI Backend
-- ⚛️ React Frontend
-- 🎯 Gemini API Integration
-
-### 🛠️ Tech Stack
-
-`Python` `FastAPI` `React.js` `SQLite` `Gemini API` `JWT`
-
----
-
-
-
-
-## 🧠 Data Structures & Algorithms
-
-<p align="center">
-  I regularly practice DSA and competitive programming to strengthen
-  my problem-solving and algorithmic thinking.
-</p>
-
-### 📚 Core Topics
-
-<p align="center">
-
-`Arrays` `Strings` `Linked Lists` `Stack` `Queue` `Hashing`  
-`Binary Search` `Sorting` `Trees` `Graphs` `Recursion`  
-`Backtracking` `Greedy` `Dynamic Programming`
-
-</p>
-
-### 🏆 Problem Solving
-
-<p align="center">
-
-🔥 <b>300+ LeetCode Problems Solved</b>  
-🏆 <b>2★ CodeChef</b>  
-⭐ <b>5★ HackerRank</b>
-
-</p>
-
-<p align="center">
-
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.codechef.com/">
-  <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-</p>
-
-
-## 📊 GitHub Stats
-
-<table align="center">
-  <tr>
-    <td>
-      <img src="./profile/stats.svg" alt="GitHub Stats" height="180"/>
-    </td>
-    <td>
-      <img src="./profile/top-langs.svg" alt="Most Used Languages" height="180"/>
-    </td>
-  </tr>
-</table>
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img
-src="https://streak-stats.demolab.com?user=mdfahad56&theme=tokyonight&hide_border=true"
-alt="GitHub Streak"/>
-
-</p>
-
----
-
-
----
-
-# 📚 Certifications
-
-| Certification | Issuer |
-|---|---|
-| Python Essentials 1 | Cisco Networking Academy |
-| Python Essentials 2 | Cisco Networking Academy |
-| SQL and Relational Databases 101 | IBM Skills Network |
-| CSS (Basic) | HackerRank |
-| JavaScript (Basic) | HackerRank |
-
----
-
-# 🎯 Current Goals
-
-- 🚀 Strengthen Data Structures & Algorithms
-- 💻 Improve Full Stack Development
-- ⚙️ Build stronger Backend Development skills
-- 🤖 Learn Generative AI
-- 🧠 Understand Large Language Models
-- 📚 Build RAG applications
-- ⚡ Learn AI Agents
-- 🐘 Learn PostgreSQL
-- ☁️ Improve deployment and cloud knowledge
-- 🏗️ Build production-ready AI applications
-- 💼 Prepare for Software Engineering roles
-
----
-
-# 📖 Currently Learning
-
-```text
-Generative AI
-     ↓
-LLMs
-     ↓
-Prompt Engineering
-     ↓
-LangChain
-     ↓
-Embeddings
-     ↓
-Vector Databases
-     ↓
-RAG
-     ↓
-AI Agents
-     ↓
-Production AI Applications
+![GitHub statistics](./profile/stats.svg)
+![Most used languages](./profile/top-langs.svg)
