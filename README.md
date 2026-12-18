@@ -9,9 +9,9 @@ Selected for the **Digital Specialist Engineer** role at Infosys.
 
 ## Selected projects
 
-### [Text-to-SQL Generator](https://github.com/mdfahad56/TextToSql)
+### [Text-to-SQL Generator](https://github.com/mdfahad56/TextToSql) · [Live product demo](https://text-to-sql-phi.vercel.app/)
 
-Ask a question like “Which products had the most orders?” The app uses the database schema to generate SQL, checks that the query is a SELECT statement, and displays the results in React.
+Try “Top 3 most expensive products” to see generated SQL and SQLite results. The hosted demo uses rules and sample data. The local version uses Gemini with FastAPI.
 
 `Python` `FastAPI` `SQLite` `Gemini` `React`
 
