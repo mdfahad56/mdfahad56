@@ -21,7 +21,7 @@ Students can find past exam papers by course, subject, semester and year. I’m 
 
 `FastAPI` `React` `Tailwind CSS`
 
-### Blood donation platform · [Frontend](https://github.com/mdfahad56/DU-frontend) / [Backend](https://github.com/mdfahad56/DU-backend)
+### Blood donation platform · [Frontend](https://github.com/mdfahad56/DU-frontend) / [Backend](https://github.com/mdfahad56/DU-backend) · [LifeStream live demo](https://du-frontend-hazel.vercel.app/)
 
 Built with my team at DU Hacks 5.0 to connect donors, patients, hospitals and blood banks. We used Socket.IO for real-time updates on blood requests.
 
